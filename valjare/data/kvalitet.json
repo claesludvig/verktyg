@@ -1035,8 +1035,8 @@
    "id": "redaktionsfloden",
    "beskrivning": "Redaktionernas nyhetsflöden",
    "status": "ok",
-   "detalj": "14379 artiklar i 7 flöden",
-   "varde": 14379.0
+   "detalj": "14410 artiklar i 7 flöden",
+   "varde": 14410.0
   },
   {
    "grupp": "aktualitet",
@@ -1363,7 +1363,7 @@
    "id": "rader_riksdag_dokument",
    "beskrivning": "Tabell riksdag_dokument",
    "status": "ok",
-   "detalj": "7447 rader (förra 7442)",
+   "detalj": "7447 rader (förra 7447)",
    "varde": 7447.0
   },
   {
@@ -1371,7 +1371,7 @@
    "id": "rader_riksdag_beslut",
    "beskrivning": "Tabell riksdag_beslut",
    "status": "ok",
-   "detalj": "8305 rader (förra 8297)",
+   "detalj": "8305 rader (förra 8305)",
    "varde": 8305.0
   },
   {
@@ -1427,7 +1427,7 @@
    "id": "rader_media_foljare",
    "beskrivning": "Tabell media_foljare",
    "status": "ok",
-   "detalj": "3019 rader (förra 2971)",
+   "detalj": "3019 rader (förra 3019)",
    "varde": 3019.0
   },
   {
@@ -1443,7 +1443,7 @@
    "id": "rader_media_omnamnanden",
    "beskrivning": "Tabell media_omnamnanden",
    "status": "ok",
-   "detalj": "616 rader (förra 560)",
+   "detalj": "616 rader (förra 616)",
    "varde": 616.0
   },
   {
@@ -1451,7 +1451,7 @@
    "id": "rader_media_google_nyheter",
    "beskrivning": "Tabell media_google_nyheter",
    "status": "ok",
-   "detalj": "1097 rader (förra 1087)",
+   "detalj": "1097 rader (förra 1097)",
    "varde": 1097.0
   },
   {
