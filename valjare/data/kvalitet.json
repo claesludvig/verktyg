@@ -1027,16 +1027,16 @@
    "id": "nyhetsfloden",
    "beskrivning": "Nyhetsflödena (Google Nyheter)",
    "status": "ok",
-   "detalj": "senaste artikel för 1 dagar sedan",
-   "varde": 1.0
+   "detalj": "senaste artikel för 0 dagar sedan",
+   "varde": 0.0
   },
   {
    "grupp": "aktualitet",
    "id": "redaktionsfloden",
    "beskrivning": "Redaktionernas nyhetsflöden",
    "status": "ok",
-   "detalj": "16663 artiklar i 7 flöden",
-   "varde": 16663.0
+   "detalj": "16862 artiklar i 7 flöden",
+   "varde": 16862.0
   },
   {
    "grupp": "aktualitet",
@@ -1427,8 +1427,8 @@
    "id": "rader_media_foljare",
    "beskrivning": "Tabell media_foljare",
    "status": "ok",
-   "detalj": "3436 rader (förra 3397)",
-   "varde": 3436.0
+   "detalj": "3478 rader (förra 3436)",
+   "varde": 3478.0
   },
   {
    "grupp": "volym",
@@ -1451,8 +1451,8 @@
    "id": "rader_media_google_nyheter",
    "beskrivning": "Tabell media_google_nyheter",
    "status": "ok",
-   "detalj": "1180 rader (förra 1173)",
-   "varde": 1180.0
+   "detalj": "1190 rader (förra 1180)",
+   "varde": 1190.0
   },
   {
    "grupp": "volym",
