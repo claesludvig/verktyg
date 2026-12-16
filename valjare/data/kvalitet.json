@@ -1035,8 +1035,8 @@
    "id": "redaktionsfloden",
    "beskrivning": "Redaktionernas nyhetsflöden",
    "status": "ok",
-   "detalj": "17486 artiklar i 7 flöden",
-   "varde": 17486.0
+   "detalj": "17694 artiklar i 7 flöden",
+   "varde": 17694.0
   },
   {
    "grupp": "aktualitet",
@@ -1427,8 +1427,8 @@
    "id": "rader_media_foljare",
    "beskrivning": "Tabell media_foljare",
    "status": "ok",
-   "detalj": "3637 rader (förra 3600)",
-   "varde": 3637.0
+   "detalj": "3640 rader (förra 3637)",
+   "varde": 3640.0
   },
   {
    "grupp": "volym",
@@ -1451,8 +1451,8 @@
    "id": "rader_media_google_nyheter",
    "beskrivning": "Tabell media_google_nyheter",
    "status": "ok",
-   "detalj": "1217 rader (förra 1208)",
-   "varde": 1217.0
+   "detalj": "1222 rader (förra 1217)",
+   "varde": 1222.0
   },
   {
    "grupp": "volym",
