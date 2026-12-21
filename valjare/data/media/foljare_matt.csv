@@ -3706,29 +3706,32 @@ datum,parti,roll,namn,plattform,konto,foljare,verifierad
 2026-12-20,KD,partiledare,Ebba Busch,TikTok,buschebba,39300,True
 2026-12-20,V,partiledare,Nooshi Dadgostar,TikTok,nooshidadgostar,69100,True
 2026-12-20,L,partiledare,Simona Mohamsson,TikTok,smohamsson,15700,True
-2026-12-21,S,parti,Socialdemokraterna,Facebook,socialdemokraterna,290139,
+2026-12-21,C,partiledare,Elisabeth Thand Ringqvist,Facebook,Elisabeththandringqvist,15424,
+2026-12-21,V,parti,Vänsterpartiet,Facebook,vansterpartiet,167977,
+2026-12-21,KD,partiledare,Ebba Busch,Facebook,buschebba,142960,
+2026-12-21,L,parti,Liberalerna,Facebook,liberalernas,43508,
+2026-12-21,L,partiledare,Simona Mohamsson,Facebook,SMohamsson,22952,
+2026-12-21,S,parti,Socialdemokraterna,X,socialdemokrat,112507,False
+2026-12-21,S,parti,Socialdemokraterna,Facebook,socialdemokraterna,290143,
 2026-12-21,S,partiledare,Magdalena Andersson,Bluesky,magdalenaandersson.socialdemokraterna.se,3474,
-2026-12-21,S,partiledare,Magdalena Andersson,Facebook,magdalenaeandersson,192184,
-2026-12-21,M,parti,Moderaterna,Facebook,moderaterna,178887,
-2026-12-21,M,partiledare,Ulf Kristersson,Facebook,UlfKristerssonM,155153,
-2026-12-21,SD,parti,Sverigedemokraterna,Facebook,sverigedemokraterna,425139,
+2026-12-21,S,partiledare,Magdalena Andersson,Facebook,magdalenaeandersson,192194,
+2026-12-21,M,parti,Moderaterna,Facebook,moderaterna,178894,
+2026-12-21,M,partiledare,Ulf Kristersson,Facebook,UlfKristerssonM,155159,
+2026-12-21,SD,parti,Sverigedemokraterna,X,sdriks,159952,True
+2026-12-21,SD,parti,Sverigedemokraterna,Facebook,sverigedemokraterna,425147,
 2026-12-21,C,parti,Centerpartiet,TikTok,Centerpartiet,4881,True
 2026-12-21,C,parti,Centerpartiet,Facebook,centerpartiet,67061,
 2026-12-21,C,partiledare,Elisabeth Thand Ringqvist,TikTok,elisabethtrc,652,False
 2026-12-21,C,partiledare,Elisabeth Thand Ringqvist,Bluesky,elisabethtr.bsky.social,135,
-2026-12-21,C,partiledare,Elisabeth Thand Ringqvist,Facebook,Elisabeththandringqvist,15424,
-2026-12-21,V,parti,Vänsterpartiet,Facebook,vansterpartiet,167977,
 2026-12-21,V,partiledare,Nooshi Dadgostar,Bluesky,nooshidadgostar.bsky.social,1559,
 2026-12-21,V,partiledare,Nooshi Dadgostar,Mastodon,nooshidadgostar@mastodon.nu,266,
-2026-12-21,KD,partiledare,Ebba Busch,X,buschebba,268838,True
-2026-12-21,KD,partiledare,Ebba Busch,Facebook,buschebba,142960,
-2026-12-21,L,parti,Liberalerna,X,liberalerna,92049,False
-2026-12-21,L,parti,Liberalerna,Facebook,liberalernas,43508,
-2026-12-21,L,partiledare,Simona Mohamsson,X,SMohamsson,30919,True
-2026-12-21,L,partiledare,Simona Mohamsson,Facebook,SMohamsson,22952,
-2026-12-21,MP,parti,Miljöpartiet,X,miljopartiet,101140,False
-2026-12-21,MP,partiledare,Amanda Lind,X,amandalind_,15915,False
-2026-12-21,MP,partiledare,Amanda Lind,Bluesky,amandalindmp.bsky.social,509,
+2026-12-21,KD,parti,Kristdemokraterna,X,kdriks,82078,False
+2026-12-21,KD,partiledare,Ebba Busch,X,buschebba,268833,True
+2026-12-21,L,parti,Liberalerna,X,liberalerna,92048,False
+2026-12-21,L,partiledare,Simona Mohamsson,X,SMohamsson,30918,True
+2026-12-21,MP,parti,Miljöpartiet,X,miljopartiet,101139,False
+2026-12-21,MP,partiledare,Amanda Lind,X,amandalind_,15914,False
+2026-12-21,MP,partiledare,Amanda Lind,Bluesky,amandalindmp.bsky.social,510,
 2026-12-21,S,parti,Socialdemokraterna,TikTok,socialdemokraternas,85100,True
 2026-12-21,SD,parti,Sverigedemokraterna,TikTok,sverigedemokraterna,237900,True
 2026-12-21,M,parti,Moderaterna,TikTok,moderaterna,227000,True
